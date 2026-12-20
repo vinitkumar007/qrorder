@@ -60,8 +60,8 @@ function draw() {
     `<div class="call"><div><b>Table ${c.tableNumber}</b> ${esc(c.reasonText)}<small>${minutesAgo(c.createdAt)} min pehle</small></div>
      <button data-ack="${c.id}">Aa raha hu</button></div>`).join('');
   const ready = orders.filter(o => o.status === 'READY');
-  $('#ready').innerHTML = ready.length ? ready.map(readyTicket).join('') : '<p class="empty">Abhi koi order parosne ke liye taiyaar nahi.</p>';
-  $('#bills').innerHTML = bills.length ? bills.map(billCard).join('') : '<p class="empty">Koi bill baaki nahi.</p>';
+  $('#ready').innerHTML = ready.length ? ready.map(readyTicket).join('') : '<p class="empty">Abhi koi order parosne ke liye taiyaar nahi..</p>';
+  $('#bills').innerHTML = bills.length ? bills.map(billCard).join('') : '<p class="empty">Koi bill baaki nahi ha..</p>';
 }
 
 async function load() {
